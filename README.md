@@ -1,17 +1,17 @@
 # Sengoku BASARA: Battle Heroes — PSP English Translation
 
-> **Status: Finalization in progress.**
+> **Status: Advanced Development.**
 
 An English localization project for **Sengoku BASARA: Battle Heroes** on PlayStation Portable.
 
-The English localization has entered its finalization stage. Final adjustments, graphical refinements and quality checks are underway before Beta testing.
+Previously announced, this English localization project is now well advanced. Translation, editing and technical integration are ongoing. The first detailed screenshot gallery showcases the progress of the current English build.
 
 ## Current Status
 
 - **Platform:** PlayStation Portable (PSP)
 - **Project:** English translation and editing
 - **Game ID:** ULJM-05436 (Japanese PSP release)
-- **Current work:** Final adjustments, editing and quality checks
+- **Current work:** Translation, editing, graphical localization and integration
 - **Beta testing:** Not started
 - **Public release:** Not announced
 
@@ -33,9 +33,9 @@ This is an unofficial fan translation project. No original game files, UMD image
 
 ## Screenshots — December 2026
 
-### Finalization preview — December 26, 2026
+### First detailed progress showcase — December 26, 2026
 
-20 new screenshots from the current English build.
+20 screenshots showcasing the current English build. Work is still in progress.
 
 | ![English build screenshot 1](screenshots/ULJM05436_00040.webp) | ![English build screenshot 2](screenshots/ULJM05436_00041.webp) |
 | --- | --- |
